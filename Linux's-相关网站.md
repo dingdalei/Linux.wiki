@@ -51,6 +51,6 @@
 
 * 李果正先生之 GNU/Linux 初学者之旅： http://info.sayya.org/~edt1023/linux_entry.html
 
-* 鸟哥这里有也一个备份(2) (http://linux.vbird.org/linux_basic/0120howtolinux/0120howtolinux_3.php)
+* 鸟哥这里有也一个备份 http://linux.vbird.org/linux_basic/0120howtolinux/0120howtolinux_3.php
 
 * 信息人的有效学习(洪朝贵教授网页) http://www.cyut.edu.tw/~ckhung/published/018learn.shtml
