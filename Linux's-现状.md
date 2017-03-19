@@ -1,1 +1,1 @@
-Linux 版本 (distributions) 
+* [Linux 版本 (distributions)](https://github.com/dingdalei/Linux/wiki/Linux-%E7%89%88%E6%9C%AC-(distributions))
