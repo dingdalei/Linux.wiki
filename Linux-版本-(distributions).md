@@ -6,6 +6,8 @@
 
 但是仍须注意的是，SuSE 与 Mandriva 都有出多种版本，请挑选属于 Desktop 的那种喔！ 
 
+> 但是必须要注意的是， X-Window 毕竟还只是一个 Linux 上面的软件，并不是一套『操作系统』，所以实际上使用他来设定系统的时候，还是有相当多的困扰的，因为毕竟他无法完全的管理好我们的Linux啊！
+
 另外，还可以参考一些网站的数据：
 * [中文指南](http://tw.ubuntuguide.org/)
 * [杨老师的图解桌面](http://apt.nc.hcc.edu.tw/docs/FC3_X/)
