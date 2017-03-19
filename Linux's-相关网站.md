@@ -57,16 +57,16 @@
 
 ### Linux 的硬件支持网站
 
-Linux 的硬件中文 HowTo： http://www.linux.org.tw/CLDP/HOWTO/hardware.html#hardware
+* Linux 的硬件中文 HowTo： http://www.linux.org.tw/CLDP/HOWTO/hardware.html#hardware
 
-Mandriva 的硬件支持： http://www.linux-mandrake.com/en/hardware.php3
+* Mandriva 的硬件支持： http://www.linux-mandrake.com/en/hardware.php3
 
-Red Hat 的硬件支持： http://hardware.redhat.com/hcl/?pagename=hcl
+* Red Hat 的硬件支持： http://hardware.redhat.com/hcl/?pagename=hcl
 
-SuSE 的硬件支持： http://hardwaredb.suse.de/index.php?LANG=en_UK
+* SuSE 的硬件支持： http://hardwaredb.suse.de/index.php?LANG=en_UK
 
-Linux 对 Printer 的支援： http://www.linuxprinting.org/
+* Linux 对 Printer 的支援： http://www.linuxprinting.org/
 
-Linux 对 Notebook 计算机的支持： http://www.linux-laptop.net/
+* Linux 对 Notebook 计算机的支持： http://www.linux-laptop.net/
 
-显示卡对 XFree86/Xorg 的支持： http://www.linuxhardware.org/
+* 显示卡对 XFree86/Xorg 的支持： http://www.linuxhardware.org/
