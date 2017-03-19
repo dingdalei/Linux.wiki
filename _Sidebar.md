@@ -4,4 +4,4 @@
 
 ## 常见问题
 - [Linux's 相关网站](https://github.com/dingdalei/Linux/wiki/Linux's-%E7%9B%B8%E5%85%B3%E7%BD%91%E7%AB%99)
-[Markdown](https://github.com/dingdalei/Linux/wiki/Markdown)
+- [Markdown](https://github.com/dingdalei/Linux/wiki/Markdown)
