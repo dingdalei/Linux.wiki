@@ -16,4 +16,4 @@
 在服务器的应用上，档案的安全性、人员账号的管理、软件的安装/修改/设定、登录文件的分析以及自动化工作排程与程序的撰写等等，都是需要学习的，而且这些东西都还未涉及服务器软件呢！
 **对吧！这些东西真的很重要，所以就要从头学起。**
 
-&emsp;&emsp;每个版本的 Linux 都是使用 http://www.kernel.org 所发展的核心， 都遵循 LSB 与 FHS 等等的架构，所以差异性其实不大啦！不过，每个 Linux distributions 在发展的时候，都有锁定他们的用户群，因此，在『预设的情况下』，每个版本都有比较特别适合的使用群。 举例来说， 就比较适合桌上型计算机使用，因为他的 X Window 整合得很好。 Red Hat Enterprise Linux 与 SuSE Enterprise Linux Server 就比较适合企业的 Linux 主机，因为他们的系统服务整合的比较好。
+&emsp;&emsp;每个版本的 Linux 都是使用 http://www.kernel.org 所发展的核心， 都遵循 LSB 与 FHS 等等的架构，所以差异性其实不大啦！不过，每个 Linux distributions 在发展的时候，都有锁定他们的用户群，因此，在『预设的情况下』，每个版本都有比较特别适合的使用群。 举例来说，ubuntu就比较适合桌上型计算机使用，因为他的 X Window 整合得很好。 Red Hat Enterprise Linux 与 SuSE Enterprise Linux Server 就比较适合企业的 Linux 主机，因为他们的系统服务整合的比较好。
