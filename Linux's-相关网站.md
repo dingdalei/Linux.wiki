@@ -54,3 +54,19 @@
 * 鸟哥这里有也一个备份 http://linux.vbird.org/linux_basic/0120howtolinux/0120howtolinux_3.php
 
 * 信息人的有效学习(洪朝贵教授网页) http://www.cyut.edu.tw/~ckhung/published/018learn.shtml
+
+### Linux 的硬件支持网站
+
+Linux 的硬件中文 HowTo： http://www.linux.org.tw/CLDP/HOWTO/hardware.html#hardware
+
+Mandriva 的硬件支持： http://www.linux-mandrake.com/en/hardware.php3
+
+Red Hat 的硬件支持： http://hardware.redhat.com/hcl/?pagename=hcl
+
+SuSE 的硬件支持： http://hardwaredb.suse.de/index.php?LANG=en_UK
+
+Linux 对 Printer 的支援： http://www.linuxprinting.org/
+
+Linux 对 Notebook 计算机的支持： http://www.linux-laptop.net/
+
+显示卡对 XFree86/Xorg 的支持： http://www.linuxhardware.org/
