@@ -1,1 +1,1 @@
-案
+* [如何规划Linux's主机](https://github.com/dingdalei/Linux/wiki/%E5%A6%82%E4%BD%95%E8%A7%84%E5%88%92Linux's%E4%B8%BB%E6%9C%BA)
