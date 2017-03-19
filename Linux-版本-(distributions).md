@@ -1,4 +1,4 @@
-如果仅想要利用 Linux 来作为您的桌上型计算机的话，那么，不需要特别针对 Linux 来进行什么特殊的学习的！反正利用 Linux 的 X Window System 的图形接口就可以达到您的需求了！您可以选择专为桌上 型计算机发行的 Linux distributions 例如：
+如果仅想要利用 Linux 来作为您的桌上型计算机的话，那么，不需要特别针对 Linux 来进行什么特殊的学习的！反正利用 Linux 的 [X Window System](https://github.com/dingdalei/Linux/wiki/Linux's-X-Window) 的图形接口就可以达到您的需求了！您可以选择专为桌上 型计算机发行的 Linux distributions 例如：
 
 * [Ubuntu](http://www.ubuntulinux.org/)
 * [Novell SuSE](http://www.novell.com/linux/suse/)
